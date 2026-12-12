@@ -1,0 +1,20 @@
+# Versions the notebooks were verified with (Python 3.10).
+# Newer pandas (>=2) / scikit-learn (>=1.3) change APIs used in these notebooks.
+numpy==1.23.5
+pandas==1.5.3
+scipy==1.10.1
+matplotlib==3.7.1
+seaborn==0.12.2
+plotly==5.15.0
+scikit-learn==1.2.2
+statsmodels==0.13.5
+xgboost==1.7.6
+openpyxl==3.1.2
+jupyter
+
+# Only for the deep-learning projects
+# (Hourly-Energy-Demand-Generation-and-Weather, Plant-Pathology-2020---FGVC7,
+#  Identification-of-Leaf-Diseases):
+# tensorflow
+# opencv-python
+# tqdm
