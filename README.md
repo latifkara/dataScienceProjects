@@ -26,10 +26,6 @@ jupyter notebook
 
 Each project folder contains its notebook and a `dataset/` (or `datasets/`) folder; notebooks read data via relative paths, so launch Jupyter from inside the project folder.
 
-## Notes
-
-Some projects (`Depression-Status-Prediction`, `Hourly-Energy-Demand-Generation-and-Weather`, `Identification-of-Leaf-Diseases`, `Energy-Efficiency-of-Buildings`) are also maintained as standalone repositories under the same GitHub account.
-
 ## License
 
-Released under the [MIT License](LICENSE). Note that the datasets in each project keep their original sources' terms.
+Released under the [MIT License](LICENSE). Note that the datasets in each project keep their original sources' terms. The third-party code in [Plant-Pathology-2020---FGVC7](Identification-of-Leaf-Diseases/Plant-Pathology-2020---FGVC7) is not covered by this license.
