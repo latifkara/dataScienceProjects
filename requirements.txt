@@ -11,7 +11,7 @@ openpyxl>=3.1
 jupyter
 
 # Deep-learning and image projects
-# (Hourly-Energy-Demand-Generation-and-Weather, Identification-of-Leaf-Diseases)
+# (Leaf-Disease-Identification and its Plant-Pathology-2020---FGVC7 notebook)
 tensorflow>=2.17
 opencv-python
 tqdm

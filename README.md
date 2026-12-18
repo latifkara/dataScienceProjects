@@ -4,16 +4,16 @@ A collection of end-to-end data science notebooks: exploratory data analysis, vi
 
 | Project | Task | Main tools |
 |---|---|---|
-| [Gender_classification](Gender_classification) | Classify gender from survey features (Logistic Regression and others) | pandas, seaborn, scikit-learn |
+| [Gender-Classification](Gender-Classification) | Classify gender from survey features (Logistic Regression and others) | pandas, seaborn, scikit-learn |
 | [Energy-Efficiency-of-Buildings](Energy-Efficiency-of-Buildings) | Regress building heating/cooling load (Linear Regression, Decision Tree) | scikit-learn |
-| [Health_condition](Health_condition) | EDA of health conditions among US children under 18 | pandas, seaborn |
+| [Child-Health-Conditions](Child-Health-Conditions) | EDA of health conditions among US children under 18 | pandas, seaborn |
 | [Human-Development-Index](Human-Development-Index) | HDI components analysis and modelling | pandas, statsmodels, scikit-learn |
-| [Jobs_Data_analysis](Jobs_Data_analysis) | Data-analyst job postings: salary/skills analysis | pandas, plotly, scikit-learn |
-| [School_Conumption](School_Conumption) | Student alcohol consumption visualisation | pandas, seaborn |
-| [TopBookList](TopBookList) | Amazon top-100 bestselling books 2009–2021 | pandas, plotly, statsmodels |
-| [Hourly-Energy-Demand-Generation-and-Weather](Hourly-Energy-Demand-Generation-and-Weather) | Energy demand/generation vs. weather, forecasting | xgboost, tensorflow, statsmodels |
+| [Data-Analyst-Jobs](Data-Analyst-Jobs) | Data-analyst job postings: salary/skills analysis | pandas, plotly, scikit-learn |
+| [Student-Alcohol-Consumption](Student-Alcohol-Consumption) | Student alcohol consumption visualisation | pandas, seaborn |
+| [Amazon-Bestselling-Books](Amazon-Bestselling-Books) | Amazon top-100 bestselling books 2009–2021 | pandas, plotly, statsmodels |
+| [Energy-Price-and-Weather](Energy-Price-and-Weather) | Energy demand/generation vs. weather, forecasting | xgboost, tensorflow, statsmodels |
 | [Depression-Status-Prediction](Depression-Status-Prediction) | Predict depression scores from motor-activity data | scikit-learn (SVR, Linear Regression) |
-| [Identification-of-Leaf-Diseases](Identification-of-Leaf-Diseases) | Plant Pathology 2020 leaf-disease image classification | opencv, keras/tensorflow |
+| [Leaf-Disease-Identification](Leaf-Disease-Identification) | Plant Pathology 2020 leaf-disease image classification | opencv, keras/tensorflow |
 
 ## Setup
 
@@ -28,4 +28,4 @@ Each project folder contains its notebook and a `dataset/` (or `datasets/`) fold
 
 ## License
 
-Released under the [MIT License](LICENSE). Note that the datasets in each project keep their original sources' terms. The third-party code in [Plant-Pathology-2020---FGVC7](Identification-of-Leaf-Diseases/Plant-Pathology-2020---FGVC7) is not covered by this license.
+Released under the [MIT License](LICENSE). Note that the datasets in each project keep their original sources' terms. The third-party code in [Plant-Pathology-2020---FGVC7](Leaf-Disease-Identification/Plant-Pathology-2020---FGVC7) is not covered by this license.
